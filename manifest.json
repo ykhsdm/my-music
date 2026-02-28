@@ -1,0 +1,18 @@
+{
+  "name": "My Music",
+  "short_name": "My Music",
+  "description": "個人用音楽プレーヤー",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0a0a1a",
+  "background_color": "#0a0a1a",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%238b5cf6' width='100' height='100' rx='20'/><path d='M35 70V25l40-7v45' fill='none' stroke='white' stroke-width='4' stroke-linecap='round'/><circle cx='28' cy='70' r='10' fill='white'/><circle cx='68' cy='63' r='10' fill='white'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
